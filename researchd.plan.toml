@@ -1,0 +1,15 @@
+# researchd 计划文件（2026-10-12 首次写入）
+# 依据：项目根目录只有 README.md。没有 CLAUDE.md、设计稿或交接文档，memory 里也没有本项目的记录。
+# 所以 now / blocker / design / start / target / milestone / task 都没写：没有可引用的出处。
+
+schema  = 1
+summary = "UBio-MolFM 生物分子基础模型代码库：基于 E2Former-V2 骨干的训练、推理和 GPU 原生 MD 模拟（README.md）"
+
+# stage 依据：按阶段定义，“设计稿未定”属于早期。本项目没有设计稿（没有 CLAUDE.md，根目录也没有 docs/），
+# 所以选早期。README 里写的 V1.5 已发布，是上游的进度，不是本项目的研究进度。
+stage  = "早期"
+paused = false
+
+# priority 依据：没有任何文档记录本项目在做什么、有什么期限，看不出活跃程度和紧迫性，所以给最低档 3。
+# （.git 目录的修改时间是 2026-10-12，分支名为 openmm-integration-docs，但没有对应文档，不作为依据。）
+priority = 3
